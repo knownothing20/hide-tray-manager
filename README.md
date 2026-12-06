@@ -1,5 +1,7 @@
 # Hide Tray Manager
 
+> **后续版本在 [tray-manager](https://github.com/knownothing20/tray-manager) 发布。** 新版支持最小化收纳、从托盘恢复窗口，以及集中管理托盘图标。可在 [Releases](https://github.com/knownothing20/tray-manager/releases) 下载 Windows 便携版。
+
 一个轻量的 Windows 托盘工具，把指定应用窗口隐藏到系统托盘，并通过托盘图标恢复窗口。
 
 使用 C#、Windows Forms 和 Windows 原生窗口 API 实现。无需安装 AutoHotkey。
